@@ -70,7 +70,7 @@ proyek-prediksi-penjualan/
 1. **Clone atau masuk ke direktori proyek**
 
    ```
-   cd proyek-prediksi-penjualan
+   cd Project_Prediksi_Trend_Penjualan
    
    ```
 
